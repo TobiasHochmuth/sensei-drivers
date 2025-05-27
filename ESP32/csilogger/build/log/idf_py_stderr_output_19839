@@ -1,0 +1,24 @@
+Command: make -j 13 all
+In file included from /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/../../_components/input_component.h:10,
+                 from /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:45:
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/../../_components/comms_uart_component.h: In function 'void setup_uart()':
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/../../_components/comms_uart_component.h:23:5: warning: missing initializer for member 'uart_config_t::<unnamed struct>::backup_before_sleep' [-Wmissing-field-initializers]
+   23 |     };
+      |     ^
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc: In function 'void app_main()':
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:362:25: error: 'MAX_COMMAND_DATA_SIZE' was not declared in this scope
+  362 |     uint8_t commandData[MAX_COMMAND_DATA_SIZE]; // Ensure MAX_COMMAND_DATA_SIZE is defined in input_component.h
+      |                         ^~~~~~~~~~~~~~~~~~~~~
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:366:45: error: 'commandData' was not declared in this scope; did you mean 'command'?
+  366 |         check_for_incoming_command(command, commandData);
+      |                                             ^~~~~~~~~~~
+      |                                             command
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:414:27: error: 'PauseAcquisition' is not a member of 'Command'
+  414 |             case Command::PauseAcquisition:
+      |                           ^~~~~~~~~~~~~~~~
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:419:27: error: 'UnpauseAcquisition' is not a member of 'Command'
+  419 |             case Command::UnpauseAcquisition:
+      |                           ^~~~~~~~~~~~~~~~~~
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/main.cc.obj] Error 1
+make[1]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/all] Error 2
+make: *** [all] Error 2

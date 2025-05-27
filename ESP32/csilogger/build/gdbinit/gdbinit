@@ -1,0 +1,2 @@
+source /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/gdbinit/symbols
+source /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/gdbinit/connect

@@ -1,0 +1,30 @@
+Command: /Users/emiliogennaro/.espressif/python_env/idf5.5_py3.13_env/bin/python /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/tools/idf_monitor.py -p /dev/cu.usbmodem589B0317151 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/csilogger.elf /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader/bootloader.elf -m '/Users/emiliogennaro/.espressif/python_env/idf5.5_py3.13_env/bin/python' '/Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.6.2 on /dev/cu.usbmodem589B0317151 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x403c8700: _stext at ??:?
+[0m
+[0;33m--- 0x403c8924: call_start_cpu0 at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+[0m
+[0;33m--- 0x40375c75: panic_abort at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/esp_system/panic.c:469
+--- 0x4037ce79: esp_system_abort at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x40385341: __assert_func at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/newlib/src/assert.c:80
+--- 0x40382d92: tlsf_free at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/heap/tlsf/tlsf.c:630 (discriminator 1)
+--- 0x40382c34: multi_heap_free_impl at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/heap/multi_heap.c:237
+--- 0x40376502: heap_caps_free at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/heap/heap_caps_base.c:86
+--- 0x4037ded9: vPortFree at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/freertos/heap_idf.c:63
+--- 0x4037d8d7: vQueueDelete at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:2376
+--- 0x4200a891: deinit_csi() at /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/../../_components/csi_component.h:158
+--- 0x4200aaa9: apply_config(CsiLoggerConfig const&, bool) at /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:210
+--- 0x4200bbf8: app_main at /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/main/main.cc:540
+--- 0x4206eb44: main_task at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/freertos/app_startup.c:208
+--- 0x4037d8e1: vPortTaskWrapper at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:139
+[0m
+[0;33m--- 0x40375bb4: esp_restart_noos at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:162
+[0m
+[0;33m--- 0x403c8700: _stext at ??:?
+[0m
+[0;33m--- 0x403c8924: call_start_cpu0 at /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+[0m
+[1;31m--- Error: read failed: [Errno 6] Device not configured[0m
+[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0m
