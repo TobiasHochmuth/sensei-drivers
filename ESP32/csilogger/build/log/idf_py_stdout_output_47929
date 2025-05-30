@@ -1,0 +1,243 @@
+Command: /Users/emiliogennaro/.espressif/python_env/idf5.5_py3.13_env/bin/python /Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/tools/idf_monitor.py -p /dev/cu.usbmodem589B0317151 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/csilogger.elf /Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader/bootloader.elf -m '/Users/emiliogennaro/.espressif/python_env/idf5.5_py3.13_env/bin/python' '/Users/emiliogennaro/Desktop/Uni/SP Project/esp-idf/tools/idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x15d8
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f84
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5-dev-3372-g38628f98b9-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time May 23 2025 15:16:55[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (27) boot: chip revision: v0.2[0m
+[0;32mI (30) boot: efuse block revision: v1.3[0m
+[0;32mI (33) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (37) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3c070020 size=17658h ( 95832) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=00027680 vaddr=3fc9b500 size=0494ch ( 18764) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=0002bfd4 vaddr=40374000 size=04044h ( 16452) load[0m
+[0;32mI (113) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=6f818h (456728) map[0m
+[0;32mI (197) esp_image: segment 4: paddr=0009f840 vaddr=40378044 size=133f8h ( 78840) load[0m
+[0;32mI (215) esp_image: segment 5: paddr=000b2c40 vaddr=600fe000 size=0001ch (    28) load[0m
+[0;32mI (224) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (224) boot: Disabling RNG early entropy source...[0m
+[0;32mI (234) cpu_start: Multicore app[0m
+[0;32mI (243) cpu_start: Pro cpu start user code[0m
+[0;32mI (243) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (248) app_init: Application information:[0m
+[0;32mI (248) app_init: Project name:     csilogger[0m
+[0;32mI (249) app_init: App version:      aea8552-dirty[0m
+[0;32mI (253) app_init: Compile time:     May 23 2025 15:17:10[0m
+[0;32mI (258) app_init: ELF file SHA256:  5a1a038a7...[0m
+[0;32mI (263) app_init: ESP-IDF:          v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (269) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (272) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (276) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (280) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (287) heap_init: At 3FCA3378 len 00046398 (280 KiB): RAM[0m
+[0;32mI (292) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (297) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (302) heap_init: At 600FE01C len 00001FCC (7 KiB): RTCRAM[0m
+[0;32mI (308) spi_flash: detected chip: boya[0m
+[0;32mI (311) spi_flash: flash io: dio[0m
+[0;33mW (314) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (326) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (332) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (339) main_task: Started on CPU0[0m
+[0;32mI (358) main_task: Calling app_main()[0m
+[0;32mI (358) app_main: Application Startup. Initializing NVS...[0m
+[0;32mI (364) app_main: Creating default event loop...[0m
+[0;32mI (364) app_main: Default event loop initialized or already running.[0m
+[0;32mI (366) app_main: Setting up host communications...[0m
+[0;32mI (371) app_main: CDC (USB JTAG Serial) Communications enabled.[0m
+[0;32mI (377) app_main: Applying initial default device configuration...[0m
+[0;32mI (382) app_main: Applying configuration (hot_start: false). New mode: 0[0m
+[0;32mI (389) app_main: Initializing WiFi stack.[0m
+[0;32mI (393) pp: pp rom version: e7ae62f[0m
+[0;32mI (396) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (402) wifi:wifi driver task: 3fcede40, prio:23, stack:6656, core=0[0m
+[0;32mI (410) wifi:wifi firmware version: 7d2994f4b[0m
+[0;32mI (410) wifi:wifi certification version: v7.0[0m
+[0;32mI (414) wifi:config NVS flash: enabled[0m
+[0;32mI (418) wifi:config nano formatting: disabled[0m
+[0;32mI (422) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (427) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (431) wifi:Init management short buffer num: 32[0m
+[0;32mI (435) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (439) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (448) wifi:Init static rx buffer num: 10[0m
+[0;32mI (451) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (456) wifi_init: rx ba win: 6[0m
+[0;32mI (458) wifi_init: accept mbox: 6[0m
+[0;32mI (461) wifi_init: tcpip mbox: 32[0m
+[0;32mI (464) wifi_init: udp mbox: 6[0m
+[0;32mI (467) wifi_init: tcp mbox: 6[0m
+[0;32mI (470) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (476) wifi_init: tcp mss: 1440[0m
+[0;32mI (479) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (486) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (490) app_main: Setting WiFi mode to STA.[0m
+[0;32mI (494) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (533) wifi:mode : sta (cc:8d:a2:0c:e0:04)[0m
+[0;32mI (533) wifi:enable tsf[0m
+[0;32mI (533) app_main: Setting WiFi bandwidth to 20MHz.[0m
+[0;32mI (534) app_main: Enabling promiscuous mode for CSI collection.[0m
+[0;32mI (538) wifi:ic_enable_sniffer[0m
+[0;32mI (541) app_main: Setting WiFi channel to 6, secondary: 0.[0m
+[0;32mI (547) app_main: Initializing CSI components for collection modes.[0m
+[0;32mI (552) app_main: Creating serial_send_task.[0m
+[0;32mI (556) app_main: serial_send_task started.[0m
+[0;32mI (560) app_main: ESP32 CSI Tool Configuration:[0m
+[0;32mI (564) app_main: ------------------------------------[0m
+[0;32mI (569) app_main: IDF Version: v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (575) app_main: Operating Mode: 0 (Passive)[0m
+[0;32mI (579) app_main: WiFi Channel: 6[0m
+[0;32mI (582) app_main: WiFi Bandwidth: 20MHz[0m
+[0;32mI (585) app_main: CSI Selection: HT-LTF[0m
+[0;32mI (589) app_main: CSI Scaling (Experimental): 0[0m
+[0;32mI (593) app_main: ------------------------------------[0m
+[0;32mI (598) app_main: New configuration successfully applied from apply_config.[0m
+[0;32mI (605) app_main: Starting main command processing loop.[0m
+[0;32mI (3939) app_main: Cmd: PauseAcquisition[0m
+[0;32mI (4950) app_main: Cmd: ChangeWifiChannel to 1[0m
+[0;32mI (4950) app_main: Applying configuration (hot_start: true). New mode: 0[0m
+[0;32mI (4950) app_main: Hot start: Halting existing WiFi/CSI activities.[0m
+[0;32mI (4956) wifi:ic_disable_sniffer[0m
+[0;32mI (4958) wifi:flush txq[0m
+[0;32mI (4960) wifi:stop sw txq[0m
+[0;32mI (4963) wifi:lmac stop hw txq[0m
+[0;32mI (4966) app_main: Initializing WiFi stack.[0m
+[0;32mI (4969) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (4973) app_main: Setting WiFi mode to STA.[0m
+[0;32mI (4978) wifi:mode : sta (cc:8d:a2:0c:e0:04)[0m
+[0;32mI (4981) wifi:enable tsf[0m
+[0;32mI (4984) app_main: Setting WiFi bandwidth to 20MHz.[0m
+[0;32mI (4988) app_main: Enabling promiscuous mode for CSI collection.[0m
+[0;32mI (4994) wifi:ic_enable_sniffer[0m
+[0;32mI (4997) app_main: Setting WiFi channel to 1, secondary: 0.[0m
+[0;32mI (5002) app_main: Initializing CSI components for collection modes.[0m
+[0;32mI (5008) app_main: Resuming serial_send_task for CSI mode.[0m
+[0;32mI (5013) app_main: ESP32 CSI Tool Configuration:[0m
+[0;32mI (5017) app_main: ------------------------------------[0m
+[0;32mI (5022) app_main: IDF Version: v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (5028) app_main: Operating Mode: 0 (Passive)[0m
+[0;32mI (5032) app_main: WiFi Channel: 1[0m
+[0;32mI (5035) app_main: WiFi Bandwidth: 20MHz[0m
+[0;32mI (5039) app_main: CSI Selection: HT-LTF[0m
+[0;32mI (5043) app_main: CSI Scaling (Experimental): 0[0m
+[0;32mI (5047) app_main: ------------------------------------[0m
+[0;32mI (5052) app_main: New configuration successfully applied from apply_config.[0m
+[0;32mI (6070) app_main: Cmd: ApplyDeviceConfig processing.[0m
+[0;32mI (6070) app_main: Applying configuration (hot_start: true). New mode: 0[0m
+[0;32mI (6070) app_main: Hot start: Halting existing WiFi/CSI activities.[0m
+[0;32mI (6076) wifi:ic_disable_sniffer[0m
+[0;32mI (6079) wifi:flush txq[0m
+[0;32mI (6081) wifi:stop sw txq[0m
+[0;32mI (6083) wifi:lmac stop hw txq[0m
+[0;32mI (6086) app_main: Initializing WiFi stack.[0m
+[0;32mI (6090) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (6094) app_main: Setting WiFi mode to STA.[0m
+[0;32mI (6099) wifi:mode : sta (cc:8d:a2:0c:e0:04)[0m
+[0;32mI (6102) wifi:enable tsf[0m
+[0;32mI (6104) app_main: Setting WiFi bandwidth to 20MHz.[0m
+[0;32mI (6109) app_main: Enabling promiscuous mode for CSI collection.[0m
+[0;32mI (6114) wifi:ic_enable_sniffer[0m
+[0;32mI (6117) app_main: Setting WiFi channel to 1, secondary: 0.[0m
+[0;32mI (6123) app_main: Initializing CSI components for collection modes.[0m
+[0;32mI (6129) app_main: Resuming serial_send_task for CSI mode.[0m
+[0;32mI (6134) app_main: ESP32 CSI Tool Configuration:[0m
+[0;32mI (6138) app_main: ------------------------------------[0m
+[0;32mI (6143) app_main: IDF Version: v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (6149) app_main: Operating Mode: 0 (Passive)[0m
+[0;32mI (6153) app_main: WiFi Channel: 1[0m
+[0;32mI (6156) app_main: WiFi Bandwidth: 20MHz[0m
+[0;32mI (6160) app_main: CSI Selection: HT-LTF[0m
+[0;32mI (6163) app_main: CSI Scaling (Experimental): 0[0m
+[0;32mI (6168) app_main: ------------------------------------[0m
+[0;32mI (6173) app_main: New configuration successfully applied from apply_config.[0m
+[0;32mI (7191) app_main: Cmd: WhitelistClear[0m
+[0;32mI (8205) app_main: Cmd: UnpauseAcquisition[0m
+[0;32mI (10232) app_main: Time synchronized. Host time: 1748009768066896, RTT approx: 1013951 us.[0m
+[0;32mI (14286) app_main: Cmd: PauseAcquisition[0m
+[0;32mI (15300) app_main: Cmd: ApplyDeviceConfig processing.[0m
+[0;32mI (15300) app_main: Applying configuration (hot_start: true). New mode: 1[0m
+[0;32mI (15300) app_main: Hot start: Halting existing WiFi/CSI activities.[0m
+[0;32mI (15307) wifi:ic_disable_sniffer[0m
+[0;32mI (15309) wifi:flush txq[0m
+[0;32mI (15311) wifi:stop sw txq[0m
+[0;32mI (15314) wifi:lmac stop hw txq[0m
+[0;32mI (15317) app_main: Initializing WiFi stack.[0m
+[0;32mI (15321) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (15324) app_main: Setting WiFi mode to STA.[0m
+[0;32mI (15330) wifi:mode : sta (cc:8d:a2:0c:e0:04)[0m
+[0;32mI (15333) wifi:enable tsf[0m
+[0;32mI (15335) app_main: Setting WiFi bandwidth to 20MHz.[0m
+[0;32mI (15340) app_main: ActiveFREE mode: Disabling promiscuous mode and ensuring CSI is off.[0m
+[0;32mI (15348) app_main: Setting WiFi channel to 1, secondary: 0.[0m
+[0;32mI (15353) app_main: apply_config: Entered ActiveFREE specific task setup.[0m
+[0;32mI (15359) app_main: apply_config: Attempting to create wifi_send_task.[0m
+[0;32mI (15366) app_main: wifi_send_task (continuous spam) started.[0m
+[0;32mI (15367) app_main: apply_config: wifi_send_task created. Attempting to suspend.[0m
+[0;32mI (15378) app_main: apply_config: wifi_send_task created and suspended.[0m
+[0;32mI (15385) app_main: apply_config: Finished ActiveFREE specific task setup.[0m
+[0;32mI (15391) app_main: ESP32 CSI Tool Configuration:[0m
+[0;32mI (15396) app_main: ------------------------------------[0m
+[0;32mI (15401) app_main: IDF Version: v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (15406) app_main: Operating Mode: 1 (ActiveFREE (Transmit))[0m
+[0;32mI (15412) app_main: WiFi Channel: 1[0m
+[0;32mI (15415) app_main: WiFi Bandwidth: 20MHz[0m
+[0;32mI (15419) app_main: CSI Selection: HT-LTF[0m
+[0;32mI (15422) app_main: CSI Scaling (Experimental): 0[0m
+[0;32mI (15427) app_main: ------------------------------------[0m
+[0;32mI (15432) app_main: New configuration successfully applied from apply_config.[0m
+[0;32mI (16450) app_main: Cmd: PauseAcquisition[0m
+[0;32mI (17464) app_main: Cmd: PauseWifiTransmit[0m
+[0;32mI (35700) app_main: Cmd: PauseAcquisition[0m
+[0;32mI (36712) app_main: Cmd: ApplyDeviceConfig processing.[0m
+[0;32mI (36712) app_main: Applying configuration (hot_start: true). New mode: 0[0m
+[0;32mI (36712) app_main: Hot start: Halting existing WiFi/CSI activities.[0m
+[0;32mI (36719) wifi:flush txq[0m
+[0;32mI (36720) wifi:stop sw txq[0m
+[0;32mI (36723) wifi:lmac stop hw txq[0m
+[0;32mI (36726) app_main: Initializing WiFi stack.[0m
+[0;32mI (36730) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (36733) app_main: Setting WiFi mode to STA.[0m
+[0;32mI (36739) wifi:mode : sta (cc:8d:a2:0c:e0:04)[0m
+[0;32mI (36742) wifi:enable tsf[0m
+[0;32mI (36744) app_main: Setting WiFi bandwidth to 20MHz.[0m
+[0;32mI (36749) app_main: Enabling promiscuous mode for CSI collection.[0m
+[0;32mI (36755) wifi:ic_enable_sniffer[0m
+[0;32mI (36757) app_main: Setting WiFi channel to 1, secondary: 0.[0m
+[0;32mI (36763) app_main: Initializing CSI components for collection modes.[0m
+[0;32mI (36769) app_main: Resuming serial_send_task for CSI mode.[0m
+[0;32mI (36774) app_main: ESP32 CSI Tool Configuration:[0m
+[0;32mI (36779) app_main: ------------------------------------[0m
+[0;32mI (36784) app_main: IDF Version: v5.5-dev-3372-g38628f98b9-dirty[0m
+[0;32mI (36789) app_main: Operating Mode: 0 (Passive)[0m
+[0;32mI (36794) app_main: WiFi Channel: 1[0m
+[0;32mI (36797) app_main: WiFi Bandwidth: 20MHz[0m
+[0;32mI (36801) app_main: CSI Selection: HT-LTF[0m
+[0;32mI (36804) app_main: CSI Scaling (Experimental): 0[0m
+[0;32mI (36809) app_main: ------------------------------------[0m
+[0;32mI (36814) app_main: New configuration successfully applied from apply_config.[0m
+[0;32mI (37832) app_main: Cmd: UnpauseAcquisition[0m
+[0;32mI (38846) app_main: Cmd: PauseWifiTransmit[0m
+[0;33mW (38846) app_main: PauseWifiTransmit: wifi_tx_task_handle is NULL. Task likely not active/created.[0m

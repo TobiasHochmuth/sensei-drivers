@@ -1,0 +1,8 @@
+menu "ESP32 CSI Tool Config"
+
+    config WIFI_CHANNEL
+        int "WiFi Channel"
+        default 6
+        help
+            Channel for CSI collection. Can be changed over USB at run time.
+endmenu

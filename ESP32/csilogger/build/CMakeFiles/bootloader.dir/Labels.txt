@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/CMakeFiles/bootloader
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/CMakeFiles/bootloader.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/CMakeFiles/bootloader-complete.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/emiliogennaro/Desktop/Uni/SP Project/esp32-csi/csilogger/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
